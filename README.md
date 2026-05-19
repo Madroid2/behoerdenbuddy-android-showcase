@@ -263,4 +263,35 @@ The system prompt has 10 explicit behavioural rules that keep Claude on-topic, a
 
 ---
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><b>Onboarding</b></td>
+    <td align="center"><b>Home</b></td>
+    <td align="center"><b>AI Chat</b></td>
+    <td align="center"><b>Process Guide</b></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/onboarding.png" width="200"/></td>
+    <td><img src="screenshots/home.png" width="200"/></td>
+    <td><img src="screenshots/chat.png" width="200"/></td>
+    <td><img src="screenshots/process_detail.png" width="200"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Deadlines</b></td>
+    <td align="center"><b>Paywall / Pro</b></td>
+    <td align="center"><b>Settings</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/deadlines.png" width="200"/></td>
+    <td><img src="screenshots/paywall.png" width="200"/></td>
+    <td><img src="screenshots/settings.png" width="200"/></td>
+    <td></td>
+  </tr>
+</table>
+
+---
+
 *This is a showcase repository. Full source code is available to recruiters and hiring managers on request — please open a GitHub issue or reach out directly.*
